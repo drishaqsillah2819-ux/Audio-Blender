@@ -1,0 +1,6 @@
+{
+  "name": "Audio Blender",
+  "description": "Interleave recordings in another language with their English translation sentence by sentence, entirely in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
